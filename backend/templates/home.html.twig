@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Symfony Backend API </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #f7f7f7;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: #fff;
+            padding: 24px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,.08);
+        }
+
+        h1 {
+            margin-top: 0;
+        }
+
+        .endpoint {
+            background: #f1f5f9;
+            border-radius: 6px;
+            padding: 16px;
+            margin-top: 16px;
+            font-family: monospace;
+        }
+
+        .method {
+            color: #16a34a;
+            font-weight: bold;
+        }
+
+        .path {
+            color: #2563eb;
+        }
+
+        .desc {
+            margin-top: 8px;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Backend</h1>
+
+    <p>This backend exposes a simple API endpoint:</p>
+
+    <div class="endpoint">
+        <div>
+            <span class="method">POST</span>
+            <span class="path">/api/sum</span>
+        </div>
+
+        <div class="desc">
+            Sums two numeric values.
+        </div>
+
+        <div class="desc">
+            <strong>Parameters:</strong>
+            <ul>
+                <li><code>a</code> — number (required)</li>
+                <li><code>b</code> — number (required)</li>
+            </ul>
+        </div>
+    </div>
+</div>
+</body>
+</html>
